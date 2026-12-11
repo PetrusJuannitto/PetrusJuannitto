@@ -63,13 +63,6 @@ Responsive website for a ballet school in Brazil, built in vanilla HTML, CSS and
 - **Clear communication** in English and Portuguese, with regular progress updates.
 - **Security by default.** Database-level access rules, no shortcuts with your data.
 
-## 📊 GitHub activity
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=PetrusJuannitto&show_icons=true&hide_border=true&theme=transparent&title_color=2C5364&icon_color=2C5364" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PetrusJuannitto&layout=compact&hide_border=true&theme=transparent&title_color=2C5364" alt="Top languages" />
-</p>
-
 ---
 
 <p align="center">
