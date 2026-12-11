@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Petrus%20Juannitto&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Web%20developer%20%C2%B7%20Spreadsheets%20%E2%86%92%20Web%20systems&descAlignY=58&descSize=18" width="100%" alt="Petrus Juannitto — Web developer" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C5364&center=true&vCenter=true&width=620&lines=8+years+running+fleets+%26+logistics;Now+I+build+the+systems+I+wished+I+had;Excel+%E2%86%92+web+apps+with+logins%2C+real-time+data+%26+reports;Based+in+Dublin%2C+Ireland+%F0%9F%87%AE%F0%9F%87%AA" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C5364&center=true&vCenter=true&width=760&lines=8+years+running+fleets+%26+logistics;Now+I+build+the+systems+I+wished+I+had;Excel+%E2%86%92+web+apps+with+real-time+data;Based+in+Dublin%2C+Ireland+%F0%9F%87%AE%F0%9F%87%AA" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -67,7 +67,7 @@ Responsive website for a ballet school in Brazil, built in vanilla HTML, CSS and
 
 <p align="center">
   <b>📫 Have a spreadsheet that should be an app? Let's talk.</b><br/><br/>
-  <a href="https://github.com/PetrusJuannitto"><img src="https://img.shields.io/badge/GitHub-PetrusJuannitto-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/petrusjuannitto"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
